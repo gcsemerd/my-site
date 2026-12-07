@@ -13,6 +13,7 @@
    Do not reuse or rename an id once shared.
    ============================================================ */
 const POSTS = [
+  { id: "phone-2026-02-05-90279a6ed1b24fdc", date: "2026-02-05", text: "Beautiful Seattle morning", photos: ["photos/phone-2026-02-05-90279a6ed1b24fdc.jpg"] },
   { id: "phone-2026-05-01-04fce48841294eb3", date: "2026-05-01", text: "Koooz sighting at Cheney Stadium", photos: ["photos/phone-2026-05-01-04fce48841294eb3.jpg"] },
   { id: "phone-2026-12-06-b6d52046dfd04c5f", date: "2026-12-06", text: "Paddleboarder in Gig Harbor", photos: ["photos/phone-2026-12-06-b6d52046dfd04c5f.jpg"] },
   { id: "phone-2026-12-01-d54ec5d8f1ec49ce", date: "2026-12-01", text: "Greatest advent calendar I have ever had", photos: ["photos/phone-2026-12-01-d54ec5d8f1ec49ce.jpg"] },
